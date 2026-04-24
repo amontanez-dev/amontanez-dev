@@ -1,4 +1,4 @@
-# Hi, I'm Adrian Montanez 👋
+# Hi, I'm Adrian Montañez 👋
 
 ### AI Enthusiast · Technical Specialist · Self-Taught Builder · Bilingual EN/ES
 
