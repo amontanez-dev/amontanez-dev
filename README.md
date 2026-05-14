@@ -41,4 +41,4 @@ the software development space.
 ---
 
 ## 📫 Let's Connect
-- 💼 [LinkedIn](#) ← paste your LinkedIn URL here
+- 💼 [LinkedIn](https://www.linkedin.com/in/adrianmontanez/)
